@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#ffffff"> <link rel="shortcut icon" type="image/png" href="https://i.imghippo.com/files/LWm4944bRo.png" />
+    <link rel="apple-touch-icon" href="https://i.imghippo.com/files/LWm4944bRo.png">
+    
+    <title>KBM Daring - UPT SMP Negeri 1 Pasuruan</title>
+    
+    <style>
+        /* Reset & Mobile Optimizations */
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent; /* Hilangkan blok biru saat tap di HP */
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+            background-color: #f8f9fa; /* Warna dasar saat loading */
+            overflow: hidden; /* Cegah scrollbar ganda */
+            
+            /* Dukungan Safe Area untuk layar HP modern (iPhone notch/Android punch-hole) */
+            padding-top: env(safe-area-inset-top);
+            padding-bottom: env(safe-area-inset-bottom);
+            padding-left: env(safe-area-inset-left);
+            padding-right: env(safe-area-inset-right);
+        }
+
+        /* Container iframe untuk handling scroll yang lebih baik di mobile */
+        .iframe-container {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            -webkit-overflow-scrolling: touch; /* Smooth scrolling di perangkat iOS */
+        }
+
+        iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            background-color: transparent;
+        }
+    </style>
+</head>
+<body>
+    <div class="iframe-container">
+        <iframe  
+            id="appFrame"
+            src="https://script.google.com/macros/s/AKfycbylNh9QmuSLu6gsWd7jdXohfwRBkZ-hTGLcQrx1Gbxercz6Xb83evKAkR6fWZYARf5b/exec"
+            allowfullscreen="true"
+            allow="camera; microphone; display-capture" 
+            title="Aplikasi KBM Daring">
+            Browser Anda tidak mendukung iframe.
+        </iframe>
+    </div>
+
+    <script>
+        // Script auto-refresh telah dihapus.
+        // Halaman ini sekarang murni berfungsi sebagai wrapper responsif.
+    </script>
+</body>
+</html>
